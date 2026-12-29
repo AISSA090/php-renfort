@@ -1,7 +1,7 @@
 <?php
 function validate($data) {
     $erreur = [];
-    if ( mb_strlen($data['modele'])>2 || mb_strlen($data['modele']<40)) {
+    if ( mb_strlen($data['modele'])<2 || mb_strlen($data['modele']>40)) {
         $erreur[] = 'invalid modele';
     }
      if (!preg_match('/^VEL-[0-9]{3}$/', $data['reference'])) {
