@@ -1,4 +1,4 @@
--- Base d'entraînement : location de vélos à Nador
+velos-- Base d'entraînement : location de vélos à Nador
 -- Recharge ce fichier au début de chaque atelier pour repartir des mêmes données.
 -- Montants en centimes (8000 = 80 MAD), comme dans Kari.
 
@@ -27,7 +27,7 @@ CREATE TABLE locations (
   FOREIGN KEY (velo_id) REFERENCES velos(id)
 );
 
-CREATE TABLE paiements (
+CREATE TABLE paiements (paiements
   id INT AUTO_INCREMENT PRIMARY KEY,
   location_id INT NOT NULL,
   montant INT NOT NULL,
